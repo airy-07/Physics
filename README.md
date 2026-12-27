@@ -52,4 +52,4 @@ Jika Anda ingin memperbaiki kesalahan teori atau kode program secara langsung:
 6. Buka halaman repositori asli di GitHub, klik tombol **Compare & pull request**, lalu klik **Create pull request**. Kami akan memeriksa hasil perubahan Anda sebelum menggabungkannya (*merge*) ke cabang utama.
 
 > [!NOTE]
-> Panduan lebih detail mengenai standar penulisan kode, penamaan berkas, format docstrings, serta tata tertib kontribusi dapat dipelajari di berkas [05_panduan_kontribusi.md](file:///d:/My%20Project/physics/Physics/00_Pendahuluan/05_panduan_kontribusi.md).
+> Panduan lebih detail mengenai standar penulisan kode, penamaan berkas, format docstrings, serta tata tertib kontribusi dapat dipelajari di berkas [05_panduan_kontribusi.md](00_Pendahuluan/05_panduan_kontribusi.md).

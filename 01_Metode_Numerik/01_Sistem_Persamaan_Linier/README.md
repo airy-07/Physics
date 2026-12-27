@@ -64,15 +64,45 @@ Namun, untuk implementasi komputer praktis, metode analitik ini sangat tidak efi
 
 Berikut adalah metode-metode numerik penyelesaian SPL yang diimplementasikan dalam repositori ini:
 
-1. **[01. Eliminasi Gauss](file:///d:/My%20Project/physics/Physics_Dev/01_Metode_Numerik/01_Sistem_Persamaan_Linier/01_eliminasi_gauss.md)** - Metode langsung dengan eliminasi maju dan substitusi mundur.
-2. **02. Eliminasi Gauss-Jordan** - Variasi Eliminasi Gauss untuk mengubah matriks menjadi matriks identitas.
-3. **03. Dekomposisi LU** - Memfaktorkan matriks $A$ menjadi matriks segitiga bawah ($L$) dan segitiga atas ($U$).
-4. **04. Dekomposisi Cholesky** - Dekomposisi khusus untuk matriks simetris positif definit.
-5. **05. Iterasi Jacobi** - Metode iteratif dasar.
-6. **06. Iterasi Gauss-Seidel** - Metode iteratif yang lebih cepat konvergen dibanding Jacobi.
-7. **07. Successive Over-Relaxation (SOR)** - Akselerasi konvergensi Gauss-Seidel dengan parameter relaksasi.
-8. **08. Conjugate Gradient (CG)** - Metode iteratif untuk matriks simetris positif definit berukuran besar.
-9. **09. Generalized Minimal Residual (GMRES)** - Metode iteratif proyeksi Krylov untuk matriks non-simetris.
-10. **10. BiConjugate Gradient (BiCG)** - Alternatif CG untuk matriks non-simetris.
-11. **11. Dekomposisi QR** - Faktorisasi matriks menggunakan matriks ortogonal ($Q$) dan matriks segitiga atas ($R$).
-12. **12. Pseudoinverse & SVD** - Penyelesaian SPL untuk kasus matriks singular atau non-persegi (*overdetermined/underdetermined*).
+1. **[01. Eliminasi Gauss](01_eliminasi_gauss.md)** - Metode langsung dengan eliminasi maju dan substitusi mundur. Berkas: [Python](Python/01_eliminasi_gauss.py), [MATLAB/Octave](MATLAB/01_eliminasi_gauss.m).
+2. **02. Eliminasi Gauss-Jordan** - Variasi Eliminasi Gauss untuk mengubah matriks menjadi matriks identitas. Berkas: [Python](Python/02_eliminasi_gauss_jordan.py), [MATLAB/Octave](MATLAB/02_eliminasi_gauss_jordan.m).
+3. **03. Dekomposisi LU** - Memfaktorkan matriks $A$ menjadi matriks segitiga bawah ($L$) dan segitiga atas ($U$). Berkas: [Python](Python/03_dekomposisi_lu.py), [MATLAB/Octave](MATLAB/03_dekomposisi_lu.m).
+4. **04. Dekomposisi Cholesky** - Dekomposisi khusus untuk matriks simetris positif definit. Berkas: [Python](Python/04_dekomposisi_cholesky.py).
+5. **05. Iterasi Jacobi** - Metode iteratif dasar. Berkas: [Python](Python/05_iterasi_jacobi.py), [MATLAB/Octave](MATLAB/05_iterasi_jacobi.m), [Excel](Excel/05_iterasi_jacobi.xlsx).
+6. **06. Iterasi Gauss-Seidel** - Metode iteratif yang lebih cepat konvergen dibanding Jacobi. Berkas: [Python](Python/06_iterasi_gauss_seidel.py), [MATLAB/Octave](MATLAB/06_iterasi_gauss_seidel.m), [Excel](Excel/06_iterasi_gauss_seidel.xlsx).
+7. **07. Successive Over-Relaxation (SOR)** - Akselerasi konvergensi Gauss-Seidel dengan parameter relaksasi. Berkas: [Python](Python/07_sor.py).
+8. **08. Conjugate Gradient (CG)** - Metode iteratif untuk matriks simetris positif definit berukuran besar. Berkas: [Python](Python/08_conjugate_gradient.py).
+9. **09. Generalized Minimal Residual (GMRES)** - Metode iteratif proyeksi Krylov untuk matriks non-simetris. Berkas: [Python](Python/09_gmres.py).
+10. **10. BiConjugate Gradient (BiCG)** - Alternatif CG untuk matriks non-simetris. Berkas: [Python](Python/10_biconjugate_gradient.py).
+11. **11. Dekomposisi QR** - Faktorisasi matriks menggunakan matriks ortogonal ($Q$) dan matriks segitiga atas ($R$). Berkas: [Python](Python/11_dekomposisi_qr.py).
+12. **12. Pseudoinverse & SVD** - Penyelesaian SPL untuk kasus matriks singular atau non-persegi (*overdetermined/underdetermined*). Berkas: [Python](Python/12_pseudoinverse_svd.py).
+
+---
+
+## Memilih Metode
+
+| Sifat matriks $A$ | Metode yang disarankan |
+| :--- | :--- |
+| Kecil dan penuh | Eliminasi Gauss atau LU |
+| Sama, tetapi banyak vektor $b$ | LU, karena faktorisasinya dipakai ulang |
+| Simetris positif definit | Cholesky; CG bila besar dan renggang |
+| Besar, renggang, tidak simetris | GMRES atau BiCG |
+| Dominan diagonal | Jacobi, Gauss-Seidel, atau SOR |
+| Persamaan lebih banyak daripada peubah | QR |
+| Hampir singular | SVD |
+
+**Bilangan kondisi** $\kappa(A)$ menentukan kepekaan solusi: galat relatif pada $b$ dapat diperbesar sampai $\kappa(A)$ kali. Pada bilangan 16 angka, $\kappa = 10^{10}$ hanya menyisakan sekitar 6 angka yang benar, apa pun metodenya.
+
+## Menjalankan
+
+```bash
+cd "01_Metode_Numerik/01_Sistem_Persamaan_Linier"
+python "Python/03_dekomposisi_lu.py"
+```
+
+Cara menjalankan berkas MATLAB/Octave dijelaskan di [panduan instalasi](../../00_Pendahuluan/02_instalasi_matlab_octave.md#5-menjalankan-berkas-m-di-repositori-ini).
+
+## Latihan
+
+1. Bandingkan jumlah iterasi Jacobi, Gauss-Seidel, dan SOR untuk matriks yang sama.
+2. Selesaikan SPL dengan matriks Hilbert $H_{ij} = 1/(i+j-1)$ berukuran 10. Berapa angka yang masih benar?

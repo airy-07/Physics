@@ -1,0 +1,41 @@
+function [x, k] = iterasi_jacobi(A, b, tol, maks_iter, verbose)
+    % ITERASI_JACOBI Menyelesaikan A*x = b dengan iterasi Jacobi.
+    %
+    % Sintaks:
+    %   iterasi_jacobi()                    -> menjalankan contoh
+    %   [x, k] = iterasi_jacobi(A, b)       -> k = jumlah iterasi
+    %   [x, k] = iterasi_jacobi(A, b, tol, maks_iter, verbose)
+    if nargin == 0
+        A = [10 -1 2 0; -1 11 -1 3; 2 -1 10 -1; 0 3 -1 8];
+        b = [6; 25; -11; 15];
+        fprintf('=== ITERASI JACOBI ===\n');
+        [x1, k1] = iterasi_jacobi(A, b, 1e-10, 1000, true);
+        fprintf('Konvergen dalam %d iterasi, ||A*x - b|| = %.2e\n', k1, norm(A * x1 - b));
+        return;
+    end
+    if nargin < 3, tol = 1e-10; end
+    if nargin < 4, maks_iter = 1000; end
+    if nargin < 5, verbose = false; end
+    b = b(:);
+    D = diag(A);
+    if any(D == 0)
+        error('Elemen diagonal tidak boleh nol.');
+    end
+    R = A - diag(D);
+    x = zeros(size(b));
+    for k = 1:maks_iter
+        x_baru = (b - R * x) ./ D;          % semua komponen memakai nilai lama
+        galat = max(abs(x_baru - x));
+        x = x_baru;
+        if verbose
+            fprintf('%4d  x = [%s]  galat = %.3e\n', k, strtrim(sprintf('%10.6f ', x)), galat);
+        end
+        if galat < tol
+            return;
+        end
+        if ~isfinite(galat) || galat > 1e100
+            break;
+        end
+    end
+    error('Jacobi tidak konvergen. Periksa dominansi diagonal A.');
+end
