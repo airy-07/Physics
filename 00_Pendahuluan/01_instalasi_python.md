@@ -15,7 +15,7 @@ Untuk kebutuhan ilmiah, sangat disarankan menggunakan distribusi **Miniconda** (
 
 ## 2. Pustaka Ilmiah yang Digunakan
 
-Proyek ini memerlukan beberapa pustaka Python berikut yang didefinisikan dalam [environment.yml](file:///d:/My%20Project/physics/Physics_Dev/environment.yml) dan [requirements.txt](file:///d:/My%20Project/physics/Physics_Dev/requirements.txt):
+Proyek ini memerlukan beberapa pustaka Python berikut yang didefinisikan dalam [environment.yml](../environment.yml) dan [requirements.txt](../requirements.txt):
 
 * **NumPy ($\ge 1.22.0$):** Untuk komputasi array multi-dimensi dan fungsi matematika linier.
 * **SciPy ($\ge 1.8.0$):** Menyediakan algoritma numerik tingkat lanjut (integrasi, optimasi, ODE, PDE).

@@ -46,10 +46,9 @@ Untuk memastikan konsistensi, setiap sub-topik di bawah modul `01` dan `02` dior
 
 Di direktori utama repositori, terdapat berkas-berkas konfigurasi dan pelacakan berikut:
 
-* **[environment.yml](file:///d:/My%20Project/physics/Physics_Dev/environment.yml)**: Berkas konfigurasi untuk membuat *virtual environment* menggunakan Conda.
-* **[requirements.txt](file:///d:/My%20Project/physics/Physics_Dev/requirements.txt)**: Berkas daftar pustaka Python untuk instalasi menggunakan `pip`.
-* **[PROGRES.md](file:///d:/My%20Project/physics/Physics_Dev/PROGRES.md)**: Lembar pemantauan status pengerjaan, revisi, dan sinkronisasi berkas dari repositori pengembangan privat (`Physics_Dev`) ke repositori publik (`Physics`).
-* **`auto_logbook.py`**: Skrip Python otomatis yang mendeteksi perubahan berkas dan memperbarui log aktivitas pengkodean (*logbook*) secara berkala.
+* **[environment.yml](../environment.yml)**: Berkas konfigurasi untuk membuat *virtual environment* menggunakan Conda.
+* **[requirements.txt](../requirements.txt)**: Berkas daftar pustaka Python untuk instalasi menggunakan `pip`.
+* **[PROGRES.md](../PROGRES.md)**: Lembar pemantauan status pengerjaan, revisi, dan sinkronisasi berkas dari repositori pengembangan privat (`Physics_Dev`) ke repositori publik (`Physics`).
 
 ---
 

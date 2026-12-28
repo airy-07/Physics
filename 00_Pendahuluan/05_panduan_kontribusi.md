@@ -33,7 +33,7 @@ Pengembangan kode dilakukan secara eksklusif di repositori pengembangan privat (
 
 ## 2. Pelacakan Progres via `PROGRES.md`
 
-Setiap kali Anda mulai mengerjakan, merevisi, atau merilis berkas baru, Anda wajib memperbarui statusnya di berkas [PROGRES.md](file:///d:/My%20Project/physics/Physics_Dev/PROGRES.md) dengan panduan sebagai berikut:
+Setiap kali Anda mulai mengerjakan, merevisi, atau merilis berkas baru, Anda wajib memperbarui statusnya di berkas [PROGRES.md](../PROGRES.md) dengan panduan sebagai berikut:
 
 * **`[ ]` (Belum Dikerjakan):** Berkas masih berupa berkas kosong atau boilerplate, dan belum diimplementasikan di repositori privat maupun publik.
 * **`[~]` (Sedang Direvisi / Belum Sinkron):** Berkas sudah dikerjakan/direvisi di repositori privat (`Physics_Dev`), tetapi perubahannya belum dipublikasikan ke repositori publik (`Physics`).

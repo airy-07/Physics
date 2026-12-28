@@ -92,3 +92,27 @@ disp("Jika matriks tercetak dan jendela grafik plot sinus muncul, instalasi Anda
 ```
 
 Jika terjadi error saat menjalankan plot di Octave Linux, pastikan pustaka grafik terinstal dengan menjalankan perintah `sudo apt install gnuplot` di terminal sistem Anda.
+
+---
+
+## 5. Menjalankan Berkas `.m` di Repositori Ini
+
+Nama berkas di repositori ini diawali angka, misalnya `01_metode_euler.m`. Angka itu menjaga urutan materi, tetapi MATLAB dan Octave tidak dapat memanggil fungsi yang nama berkasnya diawali angka. Setiap berkas berisi fungsi utama yang namanya sama tanpa angka. Fungsi itu menjalankan contoh bila dipanggil tanpa masukan.
+
+**GNU Octave:** muat berkasnya dengan `source`, lalu panggil fungsinya.
+
+```octave
+cd "01_Metode_Numerik/06_Persamaan_Diferensial_Biasa_ODE/MATLAB"
+source("01_metode_euler.m")
+metode_euler()
+```
+
+**MATLAB:** simpan salinan berkas tanpa angka, lalu panggil fungsinya.
+
+```matlab
+cd '01_Metode_Numerik/06_Persamaan_Diferensial_Biasa_ODE/MATLAB'
+copyfile('01_metode_euler.m', 'metode_euler.m')
+metode_euler()
+```
+
+Semua berkas `.m` sudah dijalankan di GNU Octave 8.4, tetapi belum diuji di MATLAB.

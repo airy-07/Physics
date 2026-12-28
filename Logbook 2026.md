@@ -23,6 +23,7 @@ Dokumen ini mencatat riwayat pembaruan berkas dan rilis fitur stabil ke reposito
 | 13 | 6 Juni 2026 | 01.28 | `01_Metode_Numerik/01_Sistem_Persamaan_Linier/Python/01_eliminasi_gauss.py` | feat: merapikan output langkah-langkah eliminasi Gauss dan menambah opsi konfirmasi y/n <!-- commit:c890ee6 --> |
 | 14 | 6 Juni 2026 | 01.28 | `Logbook 2026.md` | docs: sinkronisasi logbook rilis publik part 6 <!-- commit:c3f1caf --> |
 | 15 | 6 Juni 2026 | 01.35 | `01_Metode_Numerik/01_Sistem_Persamaan_Linier/MATLAB/01_eliminasi_gauss.m` | feat: implementasi metode Eliminasi Gauss di MATLAB/Octave dengan mode verbose <!-- commit:c5b6f96 --> |
+| 16 | 28 Desember 2026 | 02.05 | `00_Pendahuluan/`, `01_Metode_Numerik/`, `02_Fisika_Komputasi/`, `03_Scientific_Computing/`, `04_Proyek_Aplikasi/`, `05_Topik_Advanced/`, `06_Notebooks/`, `07_Dataset/`, `08_Dokumentasi/` | feat: merilis seluruh modul (teori, Python, MATLAB/Octave, Excel, notebook) |
 
 ---
 

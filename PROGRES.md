@@ -48,351 +48,351 @@ Setelah hasil revisi stabil dan Anda ingin mempublikasikannya ke repo publik:
   - [x] 03_penggunaan_jupyter.md
   - [x] 04_struktur_repo.md
   - [x] 05_panduan_kontribusi.md
-- [ ] **📁 01_Metode_Numerik/**
-  - [ ] **📁 01_Sistem_Persamaan_Linier/**
-    - [ ] **📁 Excel/**
-      - [ ] 05_iterasi_jacobi.xlsx
-      - [ ] 06_iterasi_gauss_seidel.xlsx
-    - [ ] **📁 MATLAB/**
+- [x] **📁 01_Metode_Numerik/**
+  - [x] **📁 01_Sistem_Persamaan_Linier/**
+    - [x] **📁 Excel/**
+      - [x] 05_iterasi_jacobi.xlsx
+      - [x] 06_iterasi_gauss_seidel.xlsx
+    - [x] **📁 MATLAB/**
       - [x] 01_eliminasi_gauss.m
-      - [ ] 02_eliminasi_gauss_jordan.m
-      - [ ] 03_dekomposisi_lu.m
-      - [ ] 05_iterasi_jacobi.m
-      - [ ] 06_iterasi_gauss_seidel.m
-    - [ ] **📁 Python/**
+      - [x] 02_eliminasi_gauss_jordan.m
+      - [x] 03_dekomposisi_lu.m
+      - [x] 05_iterasi_jacobi.m
+      - [x] 06_iterasi_gauss_seidel.m
+    - [x] **📁 Python/**
       - [x] 01_eliminasi_gauss.py
-      - [ ] 02_eliminasi_gauss_jordan.py
-      - [ ] 03_dekomposisi_lu.py
-      - [ ] 04_dekomposisi_cholesky.py
-      - [ ] 05_iterasi_jacobi.py
-      - [ ] 06_iterasi_gauss_seidel.py
-      - [ ] 07_sor.py
-      - [ ] 08_conjugate_gradient.py
-      - [ ] 09_gmres.py
-      - [ ] 10_biconjugate_gradient.py
-      - [ ] 11_dekomposisi_qr.py
-      - [ ] 12_pseudoinverse_svd.py
-  - [ ] **📁 02_Pencarian_Akar/**
-    - [ ] **📁 Excel/**
-      - [ ] 01_metode_bisection.xlsx
-      - [ ] 03_metode_newton_raphson.xlsx
-    - [ ] **📁 MATLAB/**
-      - [ ] 01_metode_bisection.m
-      - [ ] 03_metode_newton_raphson.m
-    - [ ] **📁 Python/**
-      - [ ] 01_metode_bisection.py
-      - [ ] 02_metode_regula_falsi.py
-      - [ ] 03_metode_newton_raphson.py
-      - [ ] 04_metode_secant.py
-      - [ ] 05_iterasi_titik_tetap.py
-      - [ ] 06_akar_polinomial.py
-  - [ ] **📁 03_Interpolasi_dan_Aproksimasi/**
-    - [ ] **📁 Excel/**
-      - [ ] 06_least_square.xlsx
-    - [ ] **📁 MATLAB/**
-      - [ ] 03_interpolasi_lagrange.m
-      - [ ] 06_least_square.m
-    - [ ] **📁 Python/**
-      - [ ] 01_interpolasi_linier.py
-      - [ ] 02_interpolasi_polinomial.py
-      - [ ] 03_interpolasi_lagrange.py
-      - [ ] 04_newton_divided_difference.py
-      - [ ] 05_spline_kubik.py
-      - [ ] 06_least_square.py
-      - [ ] 07_curve_fitting.py
-  - [ ] **📁 04_Diferensiasi_Numerik/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 03_central_difference.m
-    - [ ] **📁 Python/**
-      - [ ] 01_forward_difference.py
-      - [ ] 02_backward_difference.py
-      - [ ] 03_central_difference.py
-      - [ ] 04_second_derivative.py
-      - [ ] 05_richardson_extrapolation.py
-  - [ ] **📁 05_Integrasi_Numerik/**
-    - [ ] **📁 Excel/**
-      - [ ] 01_aturan_trapesium.xlsx
-      - [ ] 02_aturan_simpson_1_3.xlsx
-    - [ ] **📁 MATLAB/**
-      - [ ] 01_aturan_trapesium.m
-      - [ ] 02_aturan_simpson_1_3.m
-    - [ ] **📁 Python/**
-      - [ ] 01_aturan_trapesium.py
-      - [ ] 02_aturan_simpson_1_3.py
-      - [ ] 03_aturan_simpson_3_8.py
-      - [ ] 04_aturan_boole.py
-      - [ ] 05_integrasi_romberg.py
-      - [ ] 06_kuadratur_gauss_legendre.py
-      - [ ] 07_integrasi_monte_carlo.py
-      - [ ] 08_adaptive_simpson.py
-      - [ ] 09_gauss_laguerre.py
-      - [ ] 10_gauss_hermite.py
-  - [ ] **📁 06_Persamaan_Diferensial_Biasa_ODE/**
-    - [ ] **📁 Excel/**
-      - [ ] 01_metode_euler.xlsx
-    - [ ] **📁 MATLAB/**
-      - [ ] 01_metode_euler.m
-      - [ ] 05_runge_kutta_4.m
-    - [ ] **📁 Python/**
-      - [ ] 01_metode_euler.py
-      - [ ] 02_metode_heun.py
-      - [ ] 03_metode_midpoint.py
-      - [ ] 04_runge_kutta_2.py
-      - [ ] 05_runge_kutta_4.py
-      - [ ] 06_adaptive_rk45.py
-      - [ ] 07_predictor_corrector.py
-      - [ ] 08_sistem_ode.py
-  - [ ] **📁 07_Persamaan_Diferensial_Parsial_PDE/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 01_persamaan_panas_1d.m
-      - [ ] 05_persamaan_laplace.m
-    - [ ] **📁 Python/**
-      - [ ] 01_persamaan_panas_1d.py
-      - [ ] 02_persamaan_panas_2d.py
-      - [ ] 03_persamaan_gelombang_1d.py
-      - [ ] 04_persamaan_gelombang_2d.py
-      - [ ] 05_persamaan_laplace.py
-      - [ ] 06_persamaan_poisson.py
-      - [ ] 07_diffusion_equation.py
-      - [ ] 08_advection_diffusion.py
-  - [ ] **📁 08_Optimisasi_Numerik/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 01_gradient_descent.m
-    - [ ] **📁 Python/**
-      - [ ] 01_gradient_descent.py
-      - [ ] 02_newton_optimization.py
-      - [ ] 03_conjugate_gradient_optimization.py
-      - [ ] 04_golden_section_search.py
-      - [ ] 05_simulated_annealing.py
-      - [ ] 06_genetic_algorithm.py
-- [ ] **📁 02_Fisika_Komputasi/**
-  - [ ] **📁 01_Mekanika_Klasik/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 04_osilator_harmonik.m
-      - [ ] 06_pendulum_sederhana.m
-    - [ ] **📁 Python/**
-      - [ ] 01_gerak_lurus.py
-      - [ ] 02_gerak_jatuh_bebas.py
-      - [ ] 03_gerak_parabola.py
-      - [ ] 04_osilator_harmonik.py
-      - [ ] 05_osilator_teredam.py
-      - [ ] 06_pendulum_sederhana.py
-      - [ ] 07_pendulum_ganda.py
-      - [ ] 08_gerak_planet.py
-      - [ ] 09_three_body_problem.py
-      - [ ] 10_energi_potensial.py
-      - [ ] 11_analisis_gaya_mekanik.py
-      - [ ] 12_perhitungan_torsi_motor.py
-  - [ ] **📁 02_Elektromagnetisme/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 01_medan_listrik_muatan_titik.m
-      - [ ] 08_persamaan_poisson_listrik.m
-    - [ ] **📁 Python/**
-      - [ ] 01_medan_listrik_muatan_titik.py
-      - [ ] 02_potensial_listrik.py
-      - [ ] 03_medan_dipol_listrik.py
-      - [ ] 04_hukum_gauss.py
-      - [ ] 05_kapasitor_pelat_sejajar.py
-      - [ ] 06_medan_magnet_kawat_lurus.py
-      - [ ] 07_hukum_biot_savart.py
-      - [ ] 08_persamaan_poisson_listrik.py
-      - [ ] 09_gelombang_elektromagnetik.py
-  - [ ] **📁 03_Fisika_Fluida/**
-    - [ ] **📁 MATLAB/**
-      - [ ] profil_kecepatan_aliran.m
-    - [ ] **📁 Python/**
-      - [ ] 01_hukum_bernoulli.py
-      - [ ] 02_aliran_pipa.py
-      - [ ] 03_profil_poiseuille.py
-      - [ ] 04_persamaan_kontinuitas.py
-      - [ ] 05_difusi_zat_cair.py
-      - [ ] 06_advection_diffusion_fluid.py
-      - [ ] 07_lattice_boltzmann_2d.py
-  - [ ] **📁 04_Termodinamika_dan_Fisika_Statistik/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 05_monte_carlo_pi.m
-    - [ ] **📁 Python/**
-      - [ ] 01_hukum_gas_ideal.py
-      - [ ] 02_distribusi_maxwell_boltzmann.py
-      - [ ] 03_random_walk_1d.py
-      - [ ] 04_random_walk_2d.py
-      - [ ] 05_monte_carlo_pi.py
-      - [ ] 06_model_ising_1d.py
-      - [ ] 07_model_ising_2d.py
-      - [ ] 08_simulated_annealing_fisika.py
-  - [ ] **📁 05_Mekanika_Kuantum/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 04_schrodinger_finite_difference.m
-    - [ ] **📁 Python/**
-      - [ ] 01_partikel_dalam_kotak_1d.py
-      - [ ] 02_osilator_harmonik_kuantum.py
-      - [ ] 03_tunneling_effect.py
-      - [ ] 04_schrodinger_finite_difference.py
-      - [ ] 05_potensial_sumur_hingga.py
-      - [ ] 06_metode_variational.py
-      - [ ] 07_wave_packet_evolution.py
-  - [ ] **📁 06_Astrofisika_dan_Gravitasi/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 02_orbit_planet.m
-    - [ ] **📁 Python/**
-      - [ ] 01_hukum_kepler.py
-      - [ ] 02_orbit_planet.py
-      - [ ] 03_orbit_biner.py
-      - [ ] 04_n_body_simulation.py
-      - [ ] 05_kecepatan_lepas.py
-      - [ ] 06_kurva_rotasi_galaksi.py
-  - [ ] **📁 07_Fisika_Lingkungan/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 04_model_energi_surya.m
-    - [ ] **📁 Python/**
-      - [ ] 01_model_distribusi_cahaya_lux_par.py
-      - [ ] 02_model_penyebaran_polutan.py
-      - [ ] 03_model_suhu_harian.py
-      - [ ] 04_model_energi_surya.py
-      - [ ] 05_model_kualitas_udara.py
-      - [ ] 06_model_difusi_panas_lingkungan.py
-      - [ ] 07_model_radiasi_matahari.py
-  - [ ] **📁 08_Fisika_Modern_dan_Relativitas/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 05_radiasi_benda_hitam.m
-    - [ ] **📁 Python/**
-      - [ ] 01_dilatasi_waktu.py
-      - [ ] 02_kontraksi_panjang.py
-      - [ ] 03_energi_relativistik.py
-      - [ ] 04_efek_fotolistrik.py
-      - [ ] 05_radiasi_benda_hitam.py
-      - [ ] 06_distribusi_planck.py
-- [ ] **📁 03_Scientific_Computing/**
-  - [ ] **📁 01_Visualisasi_Data/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 01_plot_dasar.m
-      - [ ] 03_plot_3d.m
-    - [ ] **📁 Python/**
-      - [ ] 01_plot_dasar.py
-      - [ ] 02_subplot.py
-      - [ ] 03_plot_3d.py
-      - [ ] 04_heatmap_2d.py
-      - [ ] 05_contour_plot.py
-      - [ ] 06_animasi_pendulum.py
-      - [ ] 07_animasi_orbit.py
-      - [ ] 08_animasi_gelombang.py
-  - [ ] **📁 02_Data_Fitting_dan_Regresi/**
-    - [ ] **📁 Excel/**
-      - [ ] 01_regresi_linier.xlsx
-      - [ ] 06_chi_square_fit.xlsx
-    - [ ] **📁 Python/**
-      - [ ] 01_regresi_linier.py
-      - [ ] 02_regresi_polinomial.py
-      - [ ] 03_exponential_fit.py
-      - [ ] 04_gaussian_fit.py
-      - [ ] 05_curve_fit_scipy.py
-      - [ ] 06_chi_square_fit.py
-      - [ ] 07_fitting_data_eksperimen.py
-  - [ ] **📁 03_Analisis_Error/**
-    - [ ] **📁 Excel/**
-      - [ ] 02_propagasi_error.xlsx
-    - [ ] **📁 Python/**
-      - [ ] 01_error_absolut_relatif.py
-      - [ ] 02_propagasi_error.py
-      - [ ] 03_standard_deviation.py
-      - [ ] 04_standard_error.py
-      - [ ] 05_chi_square.py
-      - [ ] 06_uncertainty_plot.py
-  - [ ] **📁 04_Komputasi_Paralel/**
-    - [ ] **📁 MATLAB/**
-      - [ ] 01_parallel_loop.m
-    - [ ] **📁 Python/**
-      - [ ] 01_multiprocessing_dasar.py
-      - [ ] 02_parallel_monte_carlo.py
-      - [ ] 03_numba_acceleration.py
-      - [ ] 04_vectorization_numpy.py
-      - [ ] 05_gpu_cupy.py
-      - [ ] 06_benchmark_runtime.py
-  - [ ] **📁 05_Manajemen_Data_Ilmiah/**
-    - [ ] **📁 Dataset_Contoh/**
-      - [ ] data_intensitas_cahaya.csv
-      - [ ] data_osilator.csv
-      - [ ] data_suhu_harian.csv
-    - [ ] **📁 Python/**
-      - [ ] 01_baca_csv.py
-      - [ ] 02_baca_excel.py
-      - [ ] 03_baca_json.py
-      - [ ] 04_simpan_hasil_simulasi.py
-      - [ ] 05_logging_eksperimen.py
-- [ ] **📁 04_Proyek_Aplikasi/**
-  - [ ] **📁 01_Simulasi_Tata_Surya/**
-    - [ ] simulasi_tata_surya.py
-    - [ ] visualisasi_orbit.py
-    - [ ] **📁 hasil/**
-  - [ ] **📁 02_Distribusi_Temperatur_Pelat_Logam/**
-    - [ ] heat_equation_2d.py
-    - [ ] visualisasi_heatmap.py
-    - [ ] **📁 hasil/**
-  - [ ] **📁 03_Model_Ising_2D/**
-    - [ ] analisis_magnetisasi.py
-    - [ ] model_ising_2d.py
-    - [ ] **📁 hasil/**
-  - [ ] **📁 04_Simulasi_Gelombang_1D_2D/**
-    - [ ] animasi_gelombang.py
-    - [ ] gelombang_1d.py
-    - [ ] gelombang_2d.py
-    - [ ] **📁 hasil/**
-  - [ ] **📁 05_Model_Penyebaran_Polutan/**
-    - [ ] advection_diffusion_pollutant.py
-    - [ ] visualisasi_peta_polutan.py
-    - [ ] **📁 hasil/**
-  - [ ] **📁 06_Optimisasi_Panel_Surya/**
-    - [ ] model_radiasi_matahari.py
-    - [ ] optimisasi_sudut_panel.py
-    - [ ] **📁 hasil/**
-  - [ ] **📁 07_Simulasi_Pendulum_Ganda/**
-    - [ ] animasi_pendulum.py
-    - [ ] pendulum_ganda.py
-    - [ ] **📁 hasil/**
-- [ ] **📁 05_Topik_Advanced/**
-  - [ ] **📁 01_Finite_Difference_Method/**
-    - [ ] **📁 Python/**
-      - [ ] fdm_laplace_2d.py
-      - [ ] fdm_panas_1d.py
-      - [ ] fdm_wave_1d.py
-  - [ ] **📁 02_Finite_Element_Method/**
-    - [ ] **📁 Python/**
-      - [ ] fem_1d_poisson.py
-      - [ ] fem_beam_sederhana.py
-  - [ ] **📁 03_Finite_Volume_Method/**
-    - [ ] **📁 Python/**
-      - [ ] fvm_advection_1d.py
-      - [ ] fvm_diffusion_1d.py
-  - [ ] **📁 04_Lattice_Boltzmann_Method/**
-    - [ ] **📁 Python/**
-      - [ ] lbm_cavity_flow_2d.py
-  - [ ] **📁 05_Molecular_Dynamics/**
-    - [ ] **📁 Python/**
-      - [ ] lennard_jones.py
-      - [ ] molecular_dynamics_2d.py
-  - [ ] **📁 06_FDTD_Elektromagnetik/**
-    - [ ] **📁 Python/**
-      - [ ] fdtd_1d.py
-      - [ ] fdtd_2d.py
-  - [ ] **📁 07_Machine_Learning_for_Physics/**
-    - [ ] **📁 Python/**
-      - [ ] neural_network_osilator.py
-      - [ ] physics_informed_neural_network_pinn.py
-      - [ ] regresi_data_fisika.py
-- [ ] **📁 06_Notebooks/**
-  - [ ] 01_demo_metode_numerik.ipynb
-  - [ ] 02_demo_osilator_harmonik.ipynb
-  - [ ] 03_demo_persamaan_panas.ipynb
-  - [ ] 04_demo_model_ising.ipynb
-  - [ ] 05_demo_visualisasi_fisika.ipynb
-- [ ] **📁 07_Dataset/**
-  - [ ] data_intensitas_cahaya.csv
-  - [ ] data_osilator.csv
-  - [ ] data_panel_surya.csv
-  - [ ] data_suhu_harian.csv
-- [ ] **📁 08_Dokumentasi/**
-  - [ ] daftar_aplikasi_fisika.md
-  - [ ] daftar_metode.md
-  - [ ] panduan_penamaan_file.md
-  - [ ] referensi_buku_dan_paper.md
-  - [ ] roadmap.md
+      - [x] 02_eliminasi_gauss_jordan.py
+      - [x] 03_dekomposisi_lu.py
+      - [x] 04_dekomposisi_cholesky.py
+      - [x] 05_iterasi_jacobi.py
+      - [x] 06_iterasi_gauss_seidel.py
+      - [x] 07_sor.py
+      - [x] 08_conjugate_gradient.py
+      - [x] 09_gmres.py
+      - [x] 10_biconjugate_gradient.py
+      - [x] 11_dekomposisi_qr.py
+      - [x] 12_pseudoinverse_svd.py
+  - [x] **📁 02_Pencarian_Akar/**
+    - [x] **📁 Excel/**
+      - [x] 01_metode_bisection.xlsx
+      - [x] 03_metode_newton_raphson.xlsx
+    - [x] **📁 MATLAB/**
+      - [x] 01_metode_bisection.m
+      - [x] 03_metode_newton_raphson.m
+    - [x] **📁 Python/**
+      - [x] 01_metode_bisection.py
+      - [x] 02_metode_regula_falsi.py
+      - [x] 03_metode_newton_raphson.py
+      - [x] 04_metode_secant.py
+      - [x] 05_iterasi_titik_tetap.py
+      - [x] 06_akar_polinomial.py
+  - [x] **📁 03_Interpolasi_dan_Aproksimasi/**
+    - [x] **📁 Excel/**
+      - [x] 06_least_square.xlsx
+    - [x] **📁 MATLAB/**
+      - [x] 03_interpolasi_lagrange.m
+      - [x] 06_least_square.m
+    - [x] **📁 Python/**
+      - [x] 01_interpolasi_linier.py
+      - [x] 02_interpolasi_polinomial.py
+      - [x] 03_interpolasi_lagrange.py
+      - [x] 04_newton_divided_difference.py
+      - [x] 05_spline_kubik.py
+      - [x] 06_least_square.py
+      - [x] 07_curve_fitting.py
+  - [x] **📁 04_Diferensiasi_Numerik/**
+    - [x] **📁 MATLAB/**
+      - [x] 03_central_difference.m
+    - [x] **📁 Python/**
+      - [x] 01_forward_difference.py
+      - [x] 02_backward_difference.py
+      - [x] 03_central_difference.py
+      - [x] 04_second_derivative.py
+      - [x] 05_richardson_extrapolation.py
+  - [x] **📁 05_Integrasi_Numerik/**
+    - [x] **📁 Excel/**
+      - [x] 01_aturan_trapesium.xlsx
+      - [x] 02_aturan_simpson_1_3.xlsx
+    - [x] **📁 MATLAB/**
+      - [x] 01_aturan_trapesium.m
+      - [x] 02_aturan_simpson_1_3.m
+    - [x] **📁 Python/**
+      - [x] 01_aturan_trapesium.py
+      - [x] 02_aturan_simpson_1_3.py
+      - [x] 03_aturan_simpson_3_8.py
+      - [x] 04_aturan_boole.py
+      - [x] 05_integrasi_romberg.py
+      - [x] 06_kuadratur_gauss_legendre.py
+      - [x] 07_integrasi_monte_carlo.py
+      - [x] 08_adaptive_simpson.py
+      - [x] 09_gauss_laguerre.py
+      - [x] 10_gauss_hermite.py
+  - [x] **📁 06_Persamaan_Diferensial_Biasa_ODE/**
+    - [x] **📁 Excel/**
+      - [x] 01_metode_euler.xlsx
+    - [x] **📁 MATLAB/**
+      - [x] 01_metode_euler.m
+      - [x] 05_runge_kutta_4.m
+    - [x] **📁 Python/**
+      - [x] 01_metode_euler.py
+      - [x] 02_metode_heun.py
+      - [x] 03_metode_midpoint.py
+      - [x] 04_runge_kutta_2.py
+      - [x] 05_runge_kutta_4.py
+      - [x] 06_adaptive_rk45.py
+      - [x] 07_predictor_corrector.py
+      - [x] 08_sistem_ode.py
+  - [x] **📁 07_Persamaan_Diferensial_Parsial_PDE/**
+    - [x] **📁 MATLAB/**
+      - [x] 01_persamaan_panas_1d.m
+      - [x] 05_persamaan_laplace.m
+    - [x] **📁 Python/**
+      - [x] 01_persamaan_panas_1d.py
+      - [x] 02_persamaan_panas_2d.py
+      - [x] 03_persamaan_gelombang_1d.py
+      - [x] 04_persamaan_gelombang_2d.py
+      - [x] 05_persamaan_laplace.py
+      - [x] 06_persamaan_poisson.py
+      - [x] 07_diffusion_equation.py
+      - [x] 08_advection_diffusion.py
+  - [x] **📁 08_Optimisasi_Numerik/**
+    - [x] **📁 MATLAB/**
+      - [x] 01_gradient_descent.m
+    - [x] **📁 Python/**
+      - [x] 01_gradient_descent.py
+      - [x] 02_newton_optimization.py
+      - [x] 03_conjugate_gradient_optimization.py
+      - [x] 04_golden_section_search.py
+      - [x] 05_simulated_annealing.py
+      - [x] 06_genetic_algorithm.py
+- [x] **📁 02_Fisika_Komputasi/**
+  - [x] **📁 01_Mekanika_Klasik/**
+    - [x] **📁 MATLAB/**
+      - [x] 04_osilator_harmonik.m
+      - [x] 06_pendulum_sederhana.m
+    - [x] **📁 Python/**
+      - [x] 01_gerak_lurus.py
+      - [x] 02_gerak_jatuh_bebas.py
+      - [x] 03_gerak_parabola.py
+      - [x] 04_osilator_harmonik.py
+      - [x] 05_osilator_teredam.py
+      - [x] 06_pendulum_sederhana.py
+      - [x] 07_pendulum_ganda.py
+      - [x] 08_gerak_planet.py
+      - [x] 09_three_body_problem.py
+      - [x] 10_energi_potensial.py
+      - [x] 11_analisis_gaya_mekanik.py
+      - [x] 12_perhitungan_torsi_motor.py
+  - [x] **📁 02_Elektromagnetisme/**
+    - [x] **📁 MATLAB/**
+      - [x] 01_medan_listrik_muatan_titik.m
+      - [x] 08_persamaan_poisson_listrik.m
+    - [x] **📁 Python/**
+      - [x] 01_medan_listrik_muatan_titik.py
+      - [x] 02_potensial_listrik.py
+      - [x] 03_medan_dipol_listrik.py
+      - [x] 04_hukum_gauss.py
+      - [x] 05_kapasitor_pelat_sejajar.py
+      - [x] 06_medan_magnet_kawat_lurus.py
+      - [x] 07_hukum_biot_savart.py
+      - [x] 08_persamaan_poisson_listrik.py
+      - [x] 09_gelombang_elektromagnetik.py
+  - [x] **📁 03_Fisika_Fluida/**
+    - [x] **📁 MATLAB/**
+      - [x] profil_kecepatan_aliran.m
+    - [x] **📁 Python/**
+      - [x] 01_hukum_bernoulli.py
+      - [x] 02_aliran_pipa.py
+      - [x] 03_profil_poiseuille.py
+      - [x] 04_persamaan_kontinuitas.py
+      - [x] 05_difusi_zat_cair.py
+      - [x] 06_advection_diffusion_fluid.py
+      - [x] 07_lattice_boltzmann_2d.py
+  - [x] **📁 04_Termodinamika_dan_Fisika_Statistik/**
+    - [x] **📁 MATLAB/**
+      - [x] 05_monte_carlo_pi.m
+    - [x] **📁 Python/**
+      - [x] 01_hukum_gas_ideal.py
+      - [x] 02_distribusi_maxwell_boltzmann.py
+      - [x] 03_random_walk_1d.py
+      - [x] 04_random_walk_2d.py
+      - [x] 05_monte_carlo_pi.py
+      - [x] 06_model_ising_1d.py
+      - [x] 07_model_ising_2d.py
+      - [x] 08_simulated_annealing_fisika.py
+  - [x] **📁 05_Mekanika_Kuantum/**
+    - [x] **📁 MATLAB/**
+      - [x] 04_schrodinger_finite_difference.m
+    - [x] **📁 Python/**
+      - [x] 01_partikel_dalam_kotak_1d.py
+      - [x] 02_osilator_harmonik_kuantum.py
+      - [x] 03_tunneling_effect.py
+      - [x] 04_schrodinger_finite_difference.py
+      - [x] 05_potensial_sumur_hingga.py
+      - [x] 06_metode_variational.py
+      - [x] 07_wave_packet_evolution.py
+  - [x] **📁 06_Astrofisika_dan_Gravitasi/**
+    - [x] **📁 MATLAB/**
+      - [x] 02_orbit_planet.m
+    - [x] **📁 Python/**
+      - [x] 01_hukum_kepler.py
+      - [x] 02_orbit_planet.py
+      - [x] 03_orbit_biner.py
+      - [x] 04_n_body_simulation.py
+      - [x] 05_kecepatan_lepas.py
+      - [x] 06_kurva_rotasi_galaksi.py
+  - [x] **📁 07_Fisika_Lingkungan/**
+    - [x] **📁 MATLAB/**
+      - [x] 04_model_energi_surya.m
+    - [x] **📁 Python/**
+      - [x] 01_model_distribusi_cahaya_lux_par.py
+      - [x] 02_model_penyebaran_polutan.py
+      - [x] 03_model_suhu_harian.py
+      - [x] 04_model_energi_surya.py
+      - [x] 05_model_kualitas_udara.py
+      - [x] 06_model_difusi_panas_lingkungan.py
+      - [x] 07_model_radiasi_matahari.py
+  - [x] **📁 08_Fisika_Modern_dan_Relativitas/**
+    - [x] **📁 MATLAB/**
+      - [x] 05_radiasi_benda_hitam.m
+    - [x] **📁 Python/**
+      - [x] 01_dilatasi_waktu.py
+      - [x] 02_kontraksi_panjang.py
+      - [x] 03_energi_relativistik.py
+      - [x] 04_efek_fotolistrik.py
+      - [x] 05_radiasi_benda_hitam.py
+      - [x] 06_distribusi_planck.py
+- [x] **📁 03_Scientific_Computing/**
+  - [x] **📁 01_Visualisasi_Data/**
+    - [x] **📁 MATLAB/**
+      - [x] 01_plot_dasar.m
+      - [x] 03_plot_3d.m
+    - [x] **📁 Python/**
+      - [x] 01_plot_dasar.py
+      - [x] 02_subplot.py
+      - [x] 03_plot_3d.py
+      - [x] 04_heatmap_2d.py
+      - [x] 05_contour_plot.py
+      - [x] 06_animasi_pendulum.py
+      - [x] 07_animasi_orbit.py
+      - [x] 08_animasi_gelombang.py
+  - [x] **📁 02_Data_Fitting_dan_Regresi/**
+    - [x] **📁 Excel/**
+      - [x] 01_regresi_linier.xlsx
+      - [x] 06_chi_square_fit.xlsx
+    - [x] **📁 Python/**
+      - [x] 01_regresi_linier.py
+      - [x] 02_regresi_polinomial.py
+      - [x] 03_exponential_fit.py
+      - [x] 04_gaussian_fit.py
+      - [x] 05_curve_fit_scipy.py
+      - [x] 06_chi_square_fit.py
+      - [x] 07_fitting_data_eksperimen.py
+  - [x] **📁 03_Analisis_Error/**
+    - [x] **📁 Excel/**
+      - [x] 02_propagasi_error.xlsx
+    - [x] **📁 Python/**
+      - [x] 01_error_absolut_relatif.py
+      - [x] 02_propagasi_error.py
+      - [x] 03_standard_deviation.py
+      - [x] 04_standard_error.py
+      - [x] 05_chi_square.py
+      - [x] 06_uncertainty_plot.py
+  - [x] **📁 04_Komputasi_Paralel/**
+    - [x] **📁 MATLAB/**
+      - [x] 01_parallel_loop.m
+    - [x] **📁 Python/**
+      - [x] 01_multiprocessing_dasar.py
+      - [x] 02_parallel_monte_carlo.py
+      - [x] 03_numba_acceleration.py
+      - [x] 04_vectorization_numpy.py
+      - [x] 05_gpu_cupy.py
+      - [x] 06_benchmark_runtime.py
+  - [x] **📁 05_Manajemen_Data_Ilmiah/**
+    - [x] **📁 Dataset_Contoh/**
+      - [x] data_intensitas_cahaya.csv
+      - [x] data_osilator.csv
+      - [x] data_suhu_harian.csv
+    - [x] **📁 Python/**
+      - [x] 01_baca_csv.py
+      - [x] 02_baca_excel.py
+      - [x] 03_baca_json.py
+      - [x] 04_simpan_hasil_simulasi.py
+      - [x] 05_logging_eksperimen.py
+- [x] **📁 04_Proyek_Aplikasi/**
+  - [x] **📁 01_Simulasi_Tata_Surya/**
+    - [x] simulasi_tata_surya.py
+    - [x] visualisasi_orbit.py
+    - [x] **📁 hasil/**
+  - [x] **📁 02_Distribusi_Temperatur_Pelat_Logam/**
+    - [x] heat_equation_2d.py
+    - [x] visualisasi_heatmap.py
+    - [x] **📁 hasil/**
+  - [x] **📁 03_Model_Ising_2D/**
+    - [x] analisis_magnetisasi.py
+    - [x] model_ising_2d.py
+    - [x] **📁 hasil/**
+  - [x] **📁 04_Simulasi_Gelombang_1D_2D/**
+    - [x] animasi_gelombang.py
+    - [x] gelombang_1d.py
+    - [x] gelombang_2d.py
+    - [x] **📁 hasil/**
+  - [x] **📁 05_Model_Penyebaran_Polutan/**
+    - [x] advection_diffusion_pollutant.py
+    - [x] visualisasi_peta_polutan.py
+    - [x] **📁 hasil/**
+  - [x] **📁 06_Optimisasi_Panel_Surya/**
+    - [x] model_radiasi_matahari.py
+    - [x] optimisasi_sudut_panel.py
+    - [x] **📁 hasil/**
+  - [x] **📁 07_Simulasi_Pendulum_Ganda/**
+    - [x] animasi_pendulum.py
+    - [x] pendulum_ganda.py
+    - [x] **📁 hasil/**
+- [x] **📁 05_Topik_Advanced/**
+  - [x] **📁 01_Finite_Difference_Method/**
+    - [x] **📁 Python/**
+      - [x] fdm_laplace_2d.py
+      - [x] fdm_panas_1d.py
+      - [x] fdm_wave_1d.py
+  - [x] **📁 02_Finite_Element_Method/**
+    - [x] **📁 Python/**
+      - [x] fem_1d_poisson.py
+      - [x] fem_beam_sederhana.py
+  - [x] **📁 03_Finite_Volume_Method/**
+    - [x] **📁 Python/**
+      - [x] fvm_advection_1d.py
+      - [x] fvm_diffusion_1d.py
+  - [x] **📁 04_Lattice_Boltzmann_Method/**
+    - [x] **📁 Python/**
+      - [x] lbm_cavity_flow_2d.py
+  - [x] **📁 05_Molecular_Dynamics/**
+    - [x] **📁 Python/**
+      - [x] lennard_jones.py
+      - [x] molecular_dynamics_2d.py
+  - [x] **📁 06_FDTD_Elektromagnetik/**
+    - [x] **📁 Python/**
+      - [x] fdtd_1d.py
+      - [x] fdtd_2d.py
+  - [x] **📁 07_Machine_Learning_for_Physics/**
+    - [x] **📁 Python/**
+      - [x] neural_network_osilator.py
+      - [x] physics_informed_neural_network_pinn.py
+      - [x] regresi_data_fisika.py
+- [x] **📁 06_Notebooks/**
+  - [x] 01_demo_metode_numerik.ipynb
+  - [x] 02_demo_osilator_harmonik.ipynb
+  - [x] 03_demo_persamaan_panas.ipynb
+  - [x] 04_demo_model_ising.ipynb
+  - [x] 05_demo_visualisasi_fisika.ipynb
+- [x] **📁 07_Dataset/**
+  - [x] data_intensitas_cahaya.csv
+  - [x] data_osilator.csv
+  - [x] data_panel_surya.csv
+  - [x] data_suhu_harian.csv
+- [x] **📁 08_Dokumentasi/**
+  - [x] daftar_aplikasi_fisika.md
+  - [x] daftar_metode.md
+  - [x] panduan_penamaan_file.md
+  - [x] referensi_buku_dan_paper.md
+  - [x] roadmap.md

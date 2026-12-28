@@ -144,13 +144,17 @@ $$
 
 ## 4. Panduan Penggunaan Skrip Python
 
-Modul Python [01_eliminasi_gauss.py](file:///d:/My%20Project/physics/Physics_Dev/01_Metode_Numerik/01_Sistem_Persamaan_Linier/Python/01_eliminasi_gauss.py) menyediakan fungsi `eliminasi_gauss(A, b)` yang diimplementasikan dari dasar menggunakan *numpy*.
+Modul Python [01_eliminasi_gauss.py](Python/01_eliminasi_gauss.py) menyediakan fungsi `eliminasi_gauss(A, b)` yang diimplementasikan dari dasar menggunakan *numpy*.
 
 ### Cara Import dan Eksekusi:
 
+Nama berkas yang diawali angka tidak dapat dipanggil dengan `import` biasa, sehingga dipakai `runpy`. Jalankan kode ini dari folder `01_Sistem_Persamaan_Linier`.
+
 ```python
+import runpy
 import numpy as np
-from Python.01_eliminasi_gauss import eliminasi_gauss
+
+eliminasi_gauss = runpy.run_path("Python/01_eliminasi_gauss.py")["eliminasi_gauss"]
 
 # Definisikan matriks A dan vektor b
 A = np.array([
